@@ -208,7 +208,7 @@
         .catch(function (err) {
           if (btn) { btn.disabled = false; btn.textContent = btnText; }
           fail((err && err.message && err.message !== 'send failed' && err.message.length < 140 ? err.message + ' ' : '') +
-            'If this keeps happening, call or text (636) 538-9009 and we will get you scheduled.');
+            'If this keeps happening, call or text (636) 385-2101 and we will get you scheduled.');
         });
     });
   });
